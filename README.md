@@ -6,7 +6,7 @@ Career and projects: [docsom.github.io](https://docsom.github.io)
 
 ### My Strengths
 
-- **Memory for detail**: numbers, decisions, and the reasons behind them stay with me.
+- **Memory**: numbers, decisions, and the reasons behind them stay with me.
 - **Craft**: I notice small details and care about work that is put together neatly.
 - **Curiosity**: new fields, new languages, unfamiliar places.
 

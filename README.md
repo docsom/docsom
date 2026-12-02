@@ -4,9 +4,9 @@ AI engineer at Hyundai Mobis, working on on-device AI for vehicles (TTS, RAG)
 
 Career and projects: [docsom.github.io](https://docsom.github.io)
 
-### My Values
+### My Strengths
 
-- **Truth**: I'm no good at flattery. I say things straight, and I'd rather hear them straight.
+- **Memory for detail**: numbers, decisions, and the reasons behind them stay with me.
 - **Craft**: I notice small details and care about work that is put together neatly.
 - **Curiosity**: new fields, new languages, unfamiliar places.
 

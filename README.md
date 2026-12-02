@@ -16,4 +16,4 @@ Career and projects: [docsom.github.io](https://docsom.github.io)
 - More right-hand man than front man: I analyze, plan, and back the person who leads.
 - I like passing on what I know.
 
-Cool head, warm heart.
+*Cool head, warm heart.*

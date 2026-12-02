@@ -1,6 +1,6 @@
 ## Taeseung Gil (길태승)
 
-AI engineer at Hyundai Mobis, working on on-device AI for vehicles (TTS, RAG).
+AI engineer at Hyundai Mobis, working on on-device AI for vehicles (TTS, RAG)
 
 Career and projects: [docsom.github.io](https://docsom.github.io)
 
